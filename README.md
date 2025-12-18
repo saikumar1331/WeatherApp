@@ -1,1 +1,1 @@
-The Weather App is a web application that provides real-time weather updates and a 5-day weather forecast for any location. Users can enter a city name or use their current location to fetch weather data.
+The Weather App is a web application that provides real-time weather updates and a 5-day weather forecast for any location. Users can enter a city name or use their current location to fetch weather data
